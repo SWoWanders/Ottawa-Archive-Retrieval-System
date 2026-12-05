@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.ottawaarchiveretrievalsystem",
+  "appName": "Ottawa Archives",
+  "webDir": "www",
+  "backgroundColor": "#ECE4D3",
+  "android": {
+    "allowMixedContent": false
+  }
+}
